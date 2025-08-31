@@ -1,0 +1,32 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+  background: black;
+  text-align: center;
+}
+
+.success {
+  background: #0f0c29; /* green/blue gradient */
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+.fail {
+  background: #360000; /* red gradient */
+  background: linear-gradient(135deg, #360000, #800000, #b31217);
+}
+
+.page a {
+  margin-top: 20px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.page a:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
